@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia | Fine Jewelry</title>
+
+  <!--
+    ==========================================================
+    AURELIA JEWELRY - PLAIN HTML (NO CSS YET)
+    ==========================================================
+    1. Create an empty file named  style.css  in the SAME folder as this file.
+    2. Open this page in your browser. It will look plain - that is the point!
+    3. Follow the SHOP LAB slides in the CSS Study Deck and add your CSS
+       to style.css one lab at a time.
+    4. Do NOT edit this HTML to style things (no style="" attributes).
+       Use the classes and ids already here. Adding a new class is fine.
+    ==========================================================
+  -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- LAB 3: when you reach typography, add a Google Font link here (e.g. Playfair Display + Poppins) -->
+</head>
+
+<body>
+
+  <!-- ===================== HEADER / NAVBAR ===================== -->
+  <!-- LAB 4: make this header sticky.  LAB 5: lay out the navbar with Flexbox. -->
+  <header id="site-header" class="site-header">
+    <a href="#top" class="logo">Aurelia</a>
+
+    <nav id="main-nav" class="main-nav">
+      <ul class="nav-list">
+        <li><a href="#top" class="nav-link active">Home</a></li>
+        <li><a href="#categories" class="nav-link">Collections</a></li>
+        <li><a href="#featured" class="nav-link">Shop</a></li>
+        <li><a href="#about" class="nav-link">Our Story</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="#cart" class="cart-link">Cart (0)</a>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <!-- LAB 3: gradient or background image, centered text, text-shadow -->
+    <section id="hero" class="hero">
+      <p class="hero-tag">New Winter Collection</p>
+      <h2 class="hero-title">Jewelry That Tells Your Story</h2>
+      <p class="hero-text">Handcrafted gold and gemstone pieces, made to be worn every day and remembered forever.</p>
+      <a href="#featured" class="btn btn-primary">Shop Now</a>
+      <a href="#about" class="btn btn-outline">Our Story</a>
+    </section>
+
+    <!-- ===================== COLLECTIONS ===================== -->
+    <!-- LAB 6: build this as a CSS Grid with 4 columns -->
+    <section id="categories" class="categories">
+      <h2 class="section-title">Shop by Collection</h2>
+      <p class="section-subtitle">Find the piece that fits you.</p>
+
+      <div class="category-grid">
+        <a href="#featured" class="category-card">
+          <img src="https://placehold.co/400x400/e8d9b5/5b4a1f?text=Rings" alt="Rings collection">
+          <h3>Rings</h3>
+        </a>
+        <a href="#featured" class="category-card">
+          <img src="https://placehold.co/400x400/e8d9b5/5b4a1f?text=Necklaces" alt="Necklaces collection">
+          <h3>Necklaces</h3>
+        </a>
+        <a href="#featured" class="category-card">
+          <img src="https://placehold.co/400x400/e8d9b5/5b4a1f?text=Earrings" alt="Earrings collection">
+          <h3>Earrings</h3>
+        </a>
+        <a href="#featured" class="category-card">
+          <img src="https://placehold.co/400x400/e8d9b5/5b4a1f?text=Bracelets" alt="Bracelets collection">
+          <h3>Bracelets</h3>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED PRODUCTS ===================== -->
+    <!-- LAB 2: box model on .product-card.  LAB 4: position the .badge on the card.
+         LAB 6: responsive grid with auto-fit + minmax.  LAB 8: hover transitions -->
+    <section id="featured" class="featured">
+      <h2 class="section-title">Featured Pieces</h2>
+      <p class="section-subtitle">Our most loved designs this season.</p>
+
+      <div class="product-grid">
+
+        <article class="product-card">
+          <span class="badge">New</span>
+          <img src="https://placehold.co/400x400/f3e9d2/5b4a1f?text=Gold+Ring" alt="Solitaire gold ring">
+          <h3 class="product-name">Solitaire Gold Ring</h3>
+          <p class="product-desc">18k yellow gold with a brilliant-cut diamond.</p>
+          <p class="product-price">$420</p>
+          <button type="button" class="btn btn-primary">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://placehold.co/400x400/f3e9d2/5b4a1f?text=Pearl+Necklace" alt="Pearl drop necklace">
+          <h3 class="product-name">Pearl Drop Necklace</h3>
+          <p class="product-desc">Freshwater pearl on a delicate gold chain.</p>
+          <p class="product-price">$185</p>
+          <button type="button" class="btn btn-primary">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <span class="badge badge-sale">Sale</span>
+          <img src="https://placehold.co/400x400/f3e9d2/5b4a1f?text=Hoop+Earrings" alt="Classic gold hoop earrings">
+          <h3 class="product-name">Classic Gold Hoops</h3>
+          <p class="product-desc">Lightweight everyday hoops in polished gold.</p>
+          <p class="product-price"><s class="old-price">$140</s> $99</p>
+          <button type="button" class="btn btn-primary">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://placehold.co/400x400/f3e9d2/5b4a1f?text=Emerald+Bracelet" alt="Emerald tennis bracelet">
+          <h3 class="product-name">Emerald Tennis Bracelet</h3>
+          <p class="product-desc">Twenty-two emeralds set in sterling silver.</p>
+          <p class="product-price">$560</p>
+          <button type="button" class="btn btn-primary">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <span class="badge">New</span>
+          <img src="https://placehold.co/400x400/f3e9d2/5b4a1f?text=Sapphire+Pendant" alt="Sapphire pendant">
+          <h3 class="product-name">Sapphire Pendant</h3>
+          <p class="product-desc">Deep blue sapphire in a rose gold setting.</p>
+          <p class="product-price">$310</p>
+          <button type="button" class="btn btn-primary">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <img src="https://placehold.co/400x400/f3e9d2/5b4a1f?text=Stackable+Rings" alt="Stackable ring set">
+          <h3 class="product-name">Stackable Ring Set</h3>
+          <p class="product-desc">Three slim bands designed to be worn together.</p>
+          <p class="product-price">$150</p>
+          <button type="button" class="btn btn-primary">Add to Cart</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <!-- LAB 4: float the image OR LAB 5: two columns with Flexbox -->
+    <section id="about" class="about">
+      <div class="about-image">
+        <img src="https://placehold.co/600x450/e8d9b5/5b4a1f?text=Our+Workshop" alt="Aurelia workshop">
+      </div>
+      <div class="about-text">
+        <h2 class="section-title">Our Story</h2>
+        <p>Aurelia began in a small workshop with one goal: make fine jewelry that feels personal, not distant.</p>
+        <p>Every piece is designed by hand, made from ethically sourced gold and stones, and checked by our craftspeople before it reaches you.</p>
+        <a href="#contact" class="btn btn-outline">Visit Our Studio</a>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <!-- LAB 5: three equal cards in a row with Flexbox -->
+    <section id="why-us" class="why-us">
+      <h2 class="section-title">Why Aurelia</h2>
+      <div class="feature-row">
+        <div class="feature">
+          <h3>Ethically Sourced</h3>
+          <p>Recycled gold and responsibly mined stones.</p>
+        </div>
+        <div class="feature">
+          <h3>Free Shipping</h3>
+          <p>Insured delivery on every order over $100.</p>
+        </div>
+        <div class="feature">
+          <h3>30-Day Returns</h3>
+          <p>Not in love with it? Send it back, no questions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CARE GUIDE TABLE ===================== -->
+    <!-- LAB 2: practice tr:nth-child(even) and borders -->
+    <section id="care" class="care">
+      <h2 class="section-title">Jewelry Care Guide</h2>
+      <table class="care-table">
+        <thead>
+          <tr><th>Material</th><th>How to clean</th><th>How often</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Gold</td><td>Warm water, mild soap, soft cloth</td><td>Monthly</td></tr>
+          <tr><td>Silver</td><td>Polishing cloth</td><td>Every two weeks</td></tr>
+          <tr><td>Pearls</td><td>Damp cloth only, never soak</td><td>After each wear</td></tr>
+          <tr><td>Gemstones</td><td>Soft brush and lukewarm water</td><td>Monthly</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <!-- LAB 6: 3-column grid.  LAB 3: italic quote text, ::before quote mark -->
+    <section id="testimonials" class="testimonials">
+      <h2 class="section-title">Words From Our Customers</h2>
+      <div class="testimonial-grid">
+        <blockquote class="testimonial">
+          <p>The ring is even more beautiful in person. It arrived in perfect packaging.</p>
+          <cite>Selam T.</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>I wear my pearl necklace every day and get compliments constantly.</p>
+          <cite>Hanna M.</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>Fast shipping and the team helped me pick the perfect gift.</p>
+          <cite>Daniel K.</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER ===================== -->
+    <!-- LAB 2: attribute selectors  input[type="email"]  -->
+    <section id="newsletter" class="newsletter">
+      <h2 class="section-title">Join the Aurelia Circle</h2>
+      <p>Get 10% off your first order and early access to new collections.</p>
+      <form action="#" method="post" class="newsletter-form">
+        <input type="text" name="name" placeholder="Your name">
+        <input type="email" name="email" placeholder="Your email address">
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <!-- LAB 6: footer columns with Grid.  LAB 2: a[href^="https"] for social links -->
+  <footer id="contact" class="site-footer">
+    <div class="footer-column">
+      <h3>Aurelia</h3>
+      <p>Fine jewelry, made with care.</p>
+    </div>
+
+    <div class="footer-column">
+      <h3>Shop</h3>
+      <ul>
+        <li><a href="#featured">Rings</a></li>
+        <li><a href="#featured">Necklaces</a></li>
+        <li><a href="#featured">Earrings</a></li>
+        <li><a href="#featured">Bracelets</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Help</h3>
+      <ul>
+        <li><a href="#care">Jewelry Care</a></li>
+        <li><a href="#contact">Shipping</a></li>
+        <li><a href="#contact">Returns</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Follow Us</h3>
+      <ul>
+        <li><a href="https://www.instagram.com/">Instagram</a></li>
+        <li><a href="https://www.facebook.com/">Facebook</a></li>
+        <li><a href="https://www.pinterest.com/">Pinterest</a></li>
+      </ul>
+    </div>
+
+    <p class="copyright">&copy; 2026 Aurelia Fine Jewelry. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
