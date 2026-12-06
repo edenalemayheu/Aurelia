@@ -1,0 +1,22 @@
+/*Aurelia style*/
+body {
+    background-color: khaki;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+h1 {
+    color: brown;
+    font-weight: bolder;
+}
+h2 {
+    color:brown;
+    font-weight: bold;
+}
+h3 {
+    color: brown;
+    font-weight: bold;
+}
+.logo {
+    color:darkred;
+    text-align: center;
+}
